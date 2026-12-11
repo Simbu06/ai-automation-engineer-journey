@@ -8,7 +8,8 @@ A practical learning journal for AI automation engineering: detailed revision no
 | --- | --- | --- | --- |
 | [Day 01](notes/day-01-python-for-automation.md) | Python collections, counting and aggregation | 65/100 | Assessed; revision required |
 | [Day 01.1](notes/day-01-1-python-revision.md) | Nested dictionaries and API extraction | 97/100; quiz 6/6 | Passed |
-| Day 02 | Functions and modular programming | Pending | In progress |
+| [Day 02](notes/day-02-functions-and-modularity.md) | Functions and modular programming | 79/100 | Assessed; minor revision required |
+| Day 02.1 | Functions revision | Pending | Assessment not verified |
 
 ## Repository guide
 
